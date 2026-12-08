@@ -1,7 +1,9 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:22d3ee,50:818cf8,100:c026d3&text=Luv%20Mangla&fontColor=ffffff&fontSize=72&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Product&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F172A,50:164E63,100:0E7490&text=Luv%20Mangla&fontColor=FFFFFF&fontSize=72&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Full%20Stack&descAlignY=60&descSize=20&animation=fadeIn" width="100%" alt="header"/>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/luvmangla05">
@@ -198,8 +200,10 @@ Freelance build for a real clinic, covering design, development and deployment.
 </p> --> -->
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=818CF8&center=true&vCenter=true&width=560&lines=%22Ship+it%2C+learn+from+it%2C+ship+it+better.%22;Thanks+for+stopping+by+%E2%9C%A8" alt="outro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=22D3EE&center=true&vCenter=true&width=560&lines=%22Ship+it%2C+learn+from+it%2C+ship+it+better.%22;Thanks+for+stopping+by+%E2%9C%A8" alt="outro"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c026d3,50:818cf8,100:22d3ee&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:164E63,100:0F172A&height=120&section=footer" width="100%"/>
+
