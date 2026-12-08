@@ -35,11 +35,9 @@ const luv = {
   cgpa:      9.28,
   base:      "Delhi NCR, India 🇮🇳",
 
-  building:  ["MindVault", "my own product MVP"],
-  grinding:  "Striver's A2Z DSA sheet",
   stack:     ["MERN", "Python", "GenAI / RAG"],
   leading:   [
-    "Marketing Team Lead @ E-Cell JSS",
+    "Technical Team Lead @ E-Cell JSS",
     "Sponsorship Head @ Asaiverse 2027",
   ],
   certified: ["AWS ML/AI", "AWS Prompt Engineering"],
