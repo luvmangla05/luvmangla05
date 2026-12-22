@@ -143,12 +143,11 @@ Freelance build for a real clinic, covering design, development and deployment.
 
 | Role | Where | What I did |
 |---|---|---|
-| 📊 **DAI Intern** | Cambridgeshire Career Academy | Data analytics & intelligence projects |
-| 🤖 **AI/ML Intern, Team Head** | AptCoder | Led Team B and shipped a house-price ML model on Streamlit |
-| 🧩 **Product Management Intern** | Incog | Product management internship |
-| 📦 **Product Manager** | MyFab11 | Product role |
-| 📣 **Marketing Team Lead** | E-Cell JSS Noida | Lead the marketing team for E-Cell events |
-| 🎮 **Sponsorship Head** | Asaiverse 2027 (Esports + Tech Fest) | Run sponsor outreach, the pitch deck and partner deals |
+| 📊 **DAI Intern** | Cambridgeshire Career Academy | AI & Data analytics & intelligence projects |
+| 🤖 **AI/ML Intern, Team Head** | APTCODER | Built ML models and shipped them on time |
+| 📦 **Product Manager** | MyFab11, Incog | Product Development and Management |
+| 📣 **Technical Team Lead** | E-Cell JSS Noida | Lead the technical team for E-Cell |
+| 🎮 **Sponsorship Head** | Asaiverse 2027 (Esports + Tech Fest) | Lead the sponsorship team. |
 
 </details>
 
